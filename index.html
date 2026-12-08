@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4eee5">
+<meta name="theme-color" content="#f7f7f5"><meta name="referrer" content="no-referrer">
 <meta name="description" content="TEE BLISS COUTURE — considered fashion, beautifully made. Women's wear, children's wear and corporate tailoring in Abulegba, Lagos.">
 <title>TEE BLISS COUTURE — Made to Feel Like You</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +20,84 @@
 footer{background:#211b18;color:#eee2d6;padding:36px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}footer img{width:42px;height:42px;object-fit:cover;border-radius:50%}.footbrand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:17px;letter-spacing:.02em}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
 @media(max-width:800px){.nav{height:74px;padding:0 5vw}.navlinks{display:none;position:absolute;top:74px;left:0;right:0;background:var(--paper);padding:24px 6vw;flex-direction:column;gap:22px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.navcta{display:none}.menu{display:block}.brand img{width:46px;height:46px}.hero{grid-template-columns:1fr;padding:48px 6vw 65px;gap:34px}.hero-copy{padding:10px 0}.hero h1{font-size:clamp(58px,15vw,88px)}.hero-art{height:430px;margin:0 8px 0 20px}.section{padding:76px 6vw}.section-head{display:block}.section-head p{margin-top:18px}.collections{grid-template-columns:1fr;gap:16px}.collection,.collection img{height:440px;min-height:440px}.manifesto{grid-template-columns:1fr;gap:36px}.manifesto-art{height:390px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.gallery img,.gallery img:nth-child(3){height:220px;margin:0}.process{padding:76px 6vw}.steps{grid-template-columns:1fr;gap:30px}.contact{padding:80px 6vw}footer{flex-direction:column;text-align:center;padding:34px 6vw}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Apple-inspired refinement: quiet luxury, translucent surfaces, generous spacing */
+:root{--paper:#f7f7f5;--paper2:#eeefed;--ink:#171717;--muted:#777a80;--wine:#762d42;--gold:#b69a72;--line:rgba(20,20,20,.09);--serif:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#f7f7f5;font-family:var(--sans);letter-spacing:-.012em}
+.topline{background:#171717;color:#f5f5f5;padding:9px 16px;font-size:10px;letter-spacing:.12em}
+.nav{height:78px;padding:0 7vw;background:rgba(250,250,248,.82);backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px);border-bottom:1px solid rgba(0,0,0,.07);position:sticky;top:0}
+.brand img{border:0;border-radius:14px;object-fit:cover;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.brandname{font-size:15px;font-weight:650;letter-spacing:-.035em}
+.brandname small{font-size:8px;letter-spacing:.19em}
+.navlinks{gap:30px;font-size:11px;letter-spacing:-.005em;text-transform:none}
+.navlinks a{color:#45464a;transition:color .2s}
+.navlinks a:hover{color:var(--wine)}
+.navcta,.button{border-radius:999px;background:#171717;color:#fff;padding:14px 22px;font-size:12px;font-weight:600;letter-spacing:-.01em;text-transform:none;border:1px solid #171717;box-shadow:0 5px 16px rgba(0,0,0,.09)}
+.navcta:hover,.button:hover{background:#3a3a3c;color:#fff;border-color:#3a3a3c;transform:translateY(-1px)}
+.menu{color:#171717}
+.hero{min-height:650px;padding:70px 8vw 90px;gap:7vw}
+.hero-copy{padding-left:1vw}
+.eyebrow{font-size:10px;letter-spacing:.14em;color:#8a5261;font-weight:650}
+.hero h1{font-size:clamp(56px,7vw,96px);line-height:.99;font-weight:650;letter-spacing:-.075em;margin:22px 0}
+.hero h1 em{color:var(--wine);font-style:normal}
+.hero-copy p{font-size:15px;line-height:1.75;color:#696b70;letter-spacing:-.01em}
+.hero-art{height:550px;margin-right:0;border-radius:30px;overflow:visible}
+.hero-art:before{inset:14px -14px -14px 14px;border:1px solid rgba(118,45,66,.24);border-radius:30px}
+.hero-art>img{border-radius:26px;box-shadow:0 24px 60px rgba(20,20,20,.14);filter:none}
+.hero-stamp{width:104px;height:104px;left:-28px;bottom:26px;background:rgba(118,45,66,.94);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.35);box-shadow:0 12px 30px rgba(0,0,0,.16)}
+.marquee{background:#171717;color:#f5f5f5;padding:15px 0;font-size:17px}
+.section{padding:105px 8vw}
+.section-head{margin-bottom:38px}
+.section-head h2,.manifesto-copy h2,.process h2,.contact h2{font-family:var(--sans);font-weight:650;letter-spacing:-.065em}
+.section-head h2{font-size:clamp(38px,5vw,62px);line-height:1.04}
+.section-head p{font-size:13px;line-height:1.75;color:#74767b}
+.collections{gap:18px}
+.collection{border-radius:22px;min-height:430px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.07)}
+.collection img{height:430px;filter:none;transition:transform .7s}
+.collection:after{inset:30% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.68))}
+.collection-info{left:25px;bottom:24px}
+.collection-info h3{font:650 25px/1.1 var(--sans);letter-spacing:-.045em}
+.collection-info small,.collection-info a{letter-spacing:.06em}
+.manifesto{background:#eeefed}
+.manifesto-art{border-radius:24px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.1)}
+.manifesto-art img{filter:none}
+.manifesto-copy h2{font-size:clamp(40px,5vw,64px);line-height:1.02}
+.manifesto-copy h2 em{font-style:normal;color:var(--wine)}
+.manifesto-copy p{font-size:14px;line-height:1.85;color:#6e7075}
+.signature{font-family:var(--serif);font-size:22px}
+.gallery{gap:14px}
+.gallery img{border-radius:16px;filter:none;box-shadow:0 6px 22px rgba(0,0,0,.07)}
+.process{background:#171717;padding:100px 8vw}
+.process h2{font-size:clamp(42px,5vw,64px);line-height:1.04}
+.step{border-top:1px solid rgba(255,255,255,.2)}
+.step b{font:600 15px var(--sans);color:#d4b58b}
+.step h3{font:600 22px var(--sans);letter-spacing:-.04em}
+.step p{font-size:13px;line-height:1.8}
+.contact{background:#eeefed;padding:105px 8vw}
+.contact h2{font-size:clamp(44px,6.6vw,78px);line-height:1.02}
+.contact h2 em{font-style:normal;color:var(--wine)}
+.contact p{font-size:14px;line-height:1.8}
+.contact-meta{font-size:10px;letter-spacing:.07em}
+footer{background:#171717;padding:32px 7vw}
+footer img{border-radius:12px}
+.reveal{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:800px){
+ .nav{height:70px;padding:0 5vw}
+ .navlinks{top:70px;background:rgba(250,250,248,.97);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);padding:24px 7vw}
+ .brand img{width:44px;height:44px;border-radius:12px}
+ .hero{padding:52px 6vw 68px;gap:32px}
+ .hero h1{font-size:clamp(58px,14vw,84px)}
+ .hero-art{height:430px;margin:0 7px 0 16px}
+ .section{padding:76px 6vw}
+ .collection,.collection img{height:420px;min-height:420px}
+ .manifesto-art{height:380px}
+ .gallery img,.gallery img:nth-child(3){border-radius:13px}
+ .process{padding:76px 6vw}
+ .contact{padding:80px 6vw}
+}
+@media(hover:none){.collection:hover img{transform:none}}
+
 </style>
 </head>
 <body>
